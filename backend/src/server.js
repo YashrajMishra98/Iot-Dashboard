@@ -91,7 +91,7 @@ const pushDataToAnedya = async () => {
 };
 
 // Test Route
-app.get("/", (req, res) => {
+app.get("/hello", (req, res) => {
     res.send("Hello Yashraj! The IoT Dashboard API is running perfectly.");
 });
 
